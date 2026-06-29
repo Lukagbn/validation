@@ -1,8 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Barlow Semi Condensed", sans-serif;
+  font-family: "Poppins", sans-serif;
 }
 
 html,
@@ -10,11 +12,23 @@ body,
 #root {
   height: 100%;
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
 body {
   color: #ffffff;
-  padding: 32px;
+  padding-inline: 165px;
+  padding-block: 121px;
   font-weight: 400;
   background-color: #ff7979;
+}
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1110px;
+  width: 100%;
 }
